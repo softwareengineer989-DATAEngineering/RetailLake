@@ -1,0 +1,35 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Spark
+*.parquet
+
+# Airflow
+airflow.db
+logs/
+
+# dbt
+target/
+dbt_packages/
+
+# DATA
+
+data/landing/
+
+data/bronze/
+
+data/silver/
+
+data/gold/
+
+data/warehouse/
+
+*.csv
+
+*.parquet
